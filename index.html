@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart Resume Score Predictor — Analyze your resume against job descriptions with an interactive anti-gravity interface. Get match scores, missing skills, and improvement suggestions." />
+  <title>Smart Resume Score Predictor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ COSMIC BACKGROUND ============ -->
+  <div id="cosmos-bg">
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+    <canvas id="stars-canvas"></canvas>
+  </div>
+
+  <!-- Cursor force-field glow -->
+  <div id="cursor-glow"></div>
+
+  <!-- HUD frame corners -->
+  <div class="hud-corner hud-tl"></div>
+  <div class="hud-corner hud-tr"></div>
+  <div class="hud-corner hud-bl"></div>
+  <div class="hud-corner hud-br"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header id="main-header">
+    <h1>Smart Resume Score Predictor</h1>
+    <p>Paste your resume &amp; job description — get your match score</p>
+  </header>
+
+  <!-- ============ INPUT MODAL ============ -->
+  <div id="input-modal" class="modal open">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2>🚀 Analyze Your Resume</h2>
+        <p class="modal-subtitle">Paste your resume and a target job description to see how well you match.</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="input-group">
+          <label for="resumeInput">
+            <span class="label-icon">📄</span> Resume
+          </label>
+          <textarea id="resumeInput" rows="8" placeholder="Paste your full resume text here...&#10;&#10;Example:&#10;John Doe — Full Stack Developer&#10;Skills: Python, JavaScript, React, Node.js, PostgreSQL, Docker, AWS, Git&#10;Experience: 5 years building web applications…"></textarea>
+          <div class="input-hint">
+            <button class="link-btn" id="loadSampleResume" type="button">Load sample resume</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="jobInput">
+            <span class="label-icon">💼</span> Job Description
+          </label>
+          <textarea id="jobInput" rows="8" placeholder="Paste the job description here...&#10;&#10;Example:&#10;Senior Python Developer — TechNova Inc.&#10;Requirements: Python, FastAPI, PostgreSQL, AWS, Docker, Kubernetes, CI/CD…"></textarea>
+          <div class="input-hint">
+            <button class="link-btn" id="loadSampleJob" type="button">Load sample job description</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="analyzeBtn" class="primary-btn" type="button">
+          <span class="btn-icon">⚡</span> Analyze Match
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ RESULTS — ANTI-GRAVITY WORLD ============ -->
+  <div id="antigravity-world" class="hidden">
+    <!-- Dynamic entities injected by app.js -->
+  </div>
+
+  <!-- Action bar (visible in results view) -->
+  <nav id="action-bar" class="hidden">
+    <button id="btnNewAnalysis" class="nav-btn" type="button">
+      <span>📝</span> New Analysis
+    </button>
+  </nav>
+
+  <script src="analyzer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
