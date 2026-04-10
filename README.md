@@ -21,7 +21,7 @@ resume-predictor/
 ├── style.css       # Cosmic theme & glassmorphism styles
 ├── app.js          # Application logic & UI interactions
 ├── analyzer.js     # Resume analysis & scoring engine
-├── physics.js      # Anti-gravity particle animations
+├── physics.js      # animations
 └── README.md       # This file
 ```
 
