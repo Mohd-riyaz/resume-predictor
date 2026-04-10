@@ -1,4 +1,4 @@
-# 🚀 Anti-Gravity Resume Predictor
+# 🚀Resume Predictor
 
 A futuristic, cosmic-themed **Smart Resume Score Predictor** built with pure HTML, CSS, and JavaScript — no dependencies required.
 
@@ -6,8 +6,7 @@ A futuristic, cosmic-themed **Smart Resume Score Predictor** built with pure HTM
 
 - **Resume Analysis** — Paste your resume and a job description to get an instant match score
 - **Skill Gap Detection** — Identifies missing skills and suggests improvements
-- **Anti-Gravity Physics** — Floating particles and cosmic animations create an immersive experience
-- **Glassmorphism UI** — Modern frosted-glass design with vibrant gradients
+- **Glassmorphism  UI** — Modern frosted-glass design with vibrant gradients
 - **Fully Client-Side** — No server, no API keys, runs entirely in the browser
 
 ## 🖥️ Demo
